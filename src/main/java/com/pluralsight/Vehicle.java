@@ -5,12 +5,14 @@ public class Vehicle {
     protected int numberOfPassengers;
     protected int cargoCapacity;
     protected int fuelCapacity;
+    protected boolean hasWheels;
 
     public Vehicle(String color, int numberOfPassengers, int cargoCapacity, int fuelCapacity) {
     this.color =color;
     this.numberOfPassengers =numberOfPassengers;
     this.cargoCapacity =cargoCapacity;
     this.fuelCapacity =fuelCapacity;
+    hasWheels = true;
 }
     public String getColor() {
         return color;
